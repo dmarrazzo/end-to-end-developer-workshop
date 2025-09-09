@@ -6,9 +6,9 @@ projects:
       source-origin: branch
     git:
       checkoutFrom:
-        revision: '6.8'
+        revision: 'test'
       remotes:
-        origin: 'https://github.com/RedHat-EMEA-SSA-Team/end-to-end-developer-workshop.git'
+        origin: 'https://github.com/dmarrazzo/end-to-end-developer-workshop.git'
     name: workshop
 components:
   - container:
@@ -39,7 +39,7 @@ components:
           value: '-Xmx2048m -Duser.home=/home/developer'
         - name: MAVEN_MIRROR_URL
           value: 'http://nexus.opentlc-shared.svc:8081/repository/maven-all-public'
-      image: 'quay.io/redhat-emea-ssa-team/workshop-tools:6.8'      
+      image: 'quay.io/dmarrazz/workshop-tools:6.8_jdk21'      
       memoryLimit: 2048Mi
       memoryRequest: 256Mi
       mountSources: true
